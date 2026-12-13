@@ -1,0 +1,100 @@
+.my-work{
+  
+}
+
+.work-card{
+  background-color: gray;
+  text-align: center;
+}
+
+body{
+  background-color: gray;
+}
+
+body .opps{
+  border: 4px solid gray; 
+  padding: 15px;
+  color: gray;
+  border-radius: 49px;
+  background-color: black;
+  margin-bottom: 10px;
+}
+
+body .joker{
+  /*margin-left: 10px;*/
+  align-items: left;
+  color: green;
+  font-family: 'Creepster', cursive, fantasy;
+}
+
+body .jflic{
+  width: 120px;
+  align-items: left;
+}
+
+body .bflic{
+  width: 120px;
+  height: 120px;
+  margin-left: 259px;
+}
+
+body .rflic{
+  margin-left: 550px;
+}
+
+body .riddler{
+  text-align: right;
+  margin-top: -19px;
+  margin-right: 10px;
+  color: purple;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+body .bane{
+  margin-top: -22px;
+  text-align: center;
+  color: white;
+}
+
+body a{
+  text-align: center;
+}
+
+.my-work-link{
+  text-align: center;
+  border: 4px solid;
+  border-radius: 49px;
+  border-color: darkred;
+  background-color: #000000;
+  color: green;
+}
+
+.my-work-link a{
+  text-decoration: none;
+  color: red;
+}
+
+.work-card-r img{
+  width: 650px;
+  height: 450px;
+}
+
+.work-card-strudel .iframe-strudel{
+  width: 650px;
+  height: 650px;
+
+}
+
+.index-botton{
+  text-align: center;
+}
+
+.index-botton a{
+  text-decoration: none;
+}
+
+.work-card-artwork .iframe-p5js{
+  width: 650px;
+  height:650px;
+
+}
